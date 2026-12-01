@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-29T21:20:07Z",
+  "updated_at": "2026-12-01T03:55:05Z",
   "update_type": "automated_feed_scan",
   "source_note": "ATS feeds checked. A job appears active only when an employer feed returned it; other listings remain unverified leads. Handshake requires a UGA login and is not scraped.",
-  "successful_sources": 34,
+  "successful_sources": 33,
   "configured_sources": 34,
   "jobs": [
     {
@@ -29,7 +29,7 @@
       "id": "feed-frazierdeeter-7978879003",
       "company": "Frazier & Deeter",
       "title": "Campus 2028 Spring Assurance Intern",
-      "location": "Atlanta, Georgia, United States; Charlotte, North Carolina, United States; Huntsville, Alabama, United States; Nashville, Tennessee, United States; Plymouth, Minnesota, United States; Tampa, Florida, United States",
+      "location": "Atlanta, Georgia, United States; Charlotte, North Carolina, United States; Huntsville, Alabama, United States; Nashville, Tennessee, United States; Plymouth, Minnesota, United States",
       "area": "Atlanta",
       "category": "Audit",
       "season": "Spring 2028",
@@ -42,34 +42,14 @@
       "source_board": "frazierdeeter",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-10-26",
-      "deadline": null
-    },
-    {
-      "id": "feed-frazierdeeter-7978823003",
-      "company": "Frazier & Deeter",
-      "title": "Campus 2028 Spring Tax Intern",
-      "location": "Atlanta, Georgia, United States; Canton, Massachusetts, United States; Charlotte, North Carolina, United States; Huntsville, Alabama, United States; Las Vegas, Nevada, United States; Nashville, Tennessee, United States; Pensacola, Florida, United States; Plymouth, Minnesota, United States; Tampa, Florida, United States; Towson, Maryland, United States; Tuscaloosa, Alabama, United States",
-      "area": "Atlanta",
-      "category": "Tax",
-      "season": "Spring 2028",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/frazierdeeter/jobs/7978823003",
-      "source": "Frazier & Deeter employer feed",
-      "source_board": "frazierdeeter",
-      "status": "live-feed",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-11-17",
+      "posted_at": "2026-11-30",
       "deadline": null
     },
     {
       "id": "feed-frazierdeeter-7978885003",
       "company": "Frazier & Deeter",
       "title": "Campus 2028 Summer Assurance Intern",
-      "location": "Atlanta, Georgia, United States; Huntsville, Alabama, United States; Nashville, Tennessee, United States; Tampa, Florida, United States",
+      "location": "Atlanta, Georgia, United States; Huntsville, Alabama, United States; Nashville, Tennessee, United States",
       "area": "Atlanta",
       "category": "Audit",
       "season": "Summer 2028",
@@ -82,14 +62,14 @@
       "source_board": "frazierdeeter",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-10-26",
+      "posted_at": "2026-11-30",
       "deadline": null
     },
     {
       "id": "feed-frazierdeeter-7978864003",
       "company": "Frazier & Deeter",
       "title": "Campus 2028 Summer Tax Intern",
-      "location": "Alpharetta, Georgia, United States; Atlanta, Georgia, United States; Canton, Massachusetts, United States; Charlotte, North Carolina, United States; Huntsville, Alabama, United States; Pensacola, Florida, United States; Tampa, Florida, United States; Towson, Maryland, United States",
+      "location": "Alpharetta, Georgia, United States; Atlanta, Georgia, United States; Canton, Massachusetts, United States; Charlotte, North Carolina, United States; Huntsville, Alabama, United States; Pensacola, Florida, United States",
       "area": "Atlanta",
       "category": "Tax",
       "season": "Summer 2028",
@@ -102,7 +82,7 @@
       "source_board": "frazierdeeter",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-11-13",
+      "posted_at": "2026-11-30",
       "deadline": null
     },
     {
@@ -451,26 +431,6 @@
       "deadline": null
     },
     {
-      "id": "feed-asteraearlycareer2027-4729020005",
-      "company": "Astera Labs Early Career 2027",
-      "title": "Hardware Lab Engineer Intern",
-      "location": "San Jose, CA",
-      "area": "Nationwide",
-      "category": "Investment",
-      "season": "Not specified",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4729020005",
-      "source": "Astera Labs Early Career 2027 employer feed",
-      "source_board": "asteraearlycareer2027",
-      "status": "live-feed",
-      "first_seen": "2026-11-16",
-      "posted_at": "2026-11-16",
-      "deadline": null
-    },
-    {
       "id": "feed-asteraearlycareer2027-4732216005",
       "company": "Astera Labs Early Career 2027",
       "title": "Product Applications Engineer Intern (Leo)",
@@ -507,30 +467,7 @@
       "source_board": "bridgewater89",
       "status": "live-feed",
       "first_seen": "2026-11-11",
-      "posted_at": "2026-11-11",
-      "deadline": null
-    },
-    {
-      "id": "feed-drivewealth-8039368003",
-      "company": "DriveWealth",
-      "title": "AI Consulting Associate Program (AI CAP) Brokerage Intern, Summer 2027",
-      "location": "Office - Chicago",
-      "area": "Nationwide",
-      "category": "Banking",
-      "season": "Summer 2027",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "salary": null,
-      "url": "https://boards.greenhouse.io/drivewealth/jobs/8039368003?gh_jid=8039368003",
-      "source": "DriveWealth employer feed",
-      "source_board": "drivewealth",
-      "status": "live-feed",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-11-25",
+      "posted_at": "2026-11-30",
       "deadline": null
     },
     {
@@ -549,29 +486,6 @@
       ],
       "salary": null,
       "url": "https://boards.greenhouse.io/drivewealth/jobs/8200548003?gh_jid=8200548003",
-      "source": "DriveWealth employer feed",
-      "source_board": "drivewealth",
-      "status": "live-feed",
-      "first_seen": "2026-11-18",
-      "posted_at": "2026-11-25",
-      "deadline": null
-    },
-    {
-      "id": "feed-drivewealth-8038087003",
-      "company": "DriveWealth",
-      "title": "AI Consulting Associate Program (AI CAP) Product Owner Intern, Summer 2027",
-      "location": "Office - Chicago; Office - NYC",
-      "area": "Nationwide",
-      "category": "Consulting",
-      "season": "Summer 2027",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "salary": null,
-      "url": "https://boards.greenhouse.io/drivewealth/jobs/8038087003?gh_jid=8038087003",
       "source": "DriveWealth employer feed",
       "source_board": "drivewealth",
       "status": "live-feed",
@@ -637,6 +551,26 @@
       "status": "live-feed",
       "first_seen": "2026-11-09",
       "posted_at": "2026-10-13",
+      "deadline": null
+    },
+    {
+      "id": "feed-frazierdeeter-7978823003",
+      "company": "Frazier & Deeter",
+      "title": "Campus 2028 Spring Tax Intern",
+      "location": "Canton, Massachusetts, United States; Charlotte, North Carolina, United States; Huntsville, Alabama, United States; Las Vegas, Nevada, United States; Nashville, Tennessee, United States; Plymouth, Minnesota, United States; Tampa, Florida, United States; Tuscaloosa, Alabama, United States",
+      "area": "Nationwide",
+      "category": "Tax",
+      "season": "Spring 2028",
+      "eligibility": "unknown",
+      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
+      "graduation_years": [],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/frazierdeeter/jobs/7978823003",
+      "source": "Frazier & Deeter employer feed",
+      "source_board": "frazierdeeter",
+      "status": "live-feed",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-11-30",
       "deadline": null
     },
     {
@@ -727,29 +661,6 @@
       "status": "live-feed",
       "first_seen": "2026-11-20",
       "posted_at": "2026-11-19",
-      "deadline": null
-    },
-    {
-      "id": "feed-galaxydigitalservices-6267160004",
-      "company": "Galaxy",
-      "title": "2027 FP&A Intern - NYC",
-      "location": "New York",
-      "area": "Nationwide",
-      "category": "Finance",
-      "season": "Not specified",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6267160004",
-      "source": "Galaxy employer feed",
-      "source_board": "galaxydigitalservices",
-      "status": "live-feed",
-      "first_seen": "2026-11-20",
-      "posted_at": "2026-11-20",
       "deadline": null
     },
     {
@@ -1372,29 +1283,6 @@
       "deadline": null
     },
     {
-      "id": "feed-secretariatadvisorsllc-4396076009",
-      "company": "Secretariat",
-      "title": "Intern, Construction Delay ",
-      "location": "New York, New York, United States",
-      "area": "Nationwide",
-      "category": "Consulting",
-      "season": "Not specified",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396076009",
-      "source": "Secretariat employer feed",
-      "source_board": "secretariatadvisorsllc",
-      "status": "live-feed",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-09-04",
-      "deadline": null
-    },
-    {
       "id": "feed-secretariatadvisorsllc-4396459009",
       "company": "Secretariat",
       "title": "Intern, Construction Delay ",
@@ -1441,13 +1329,13 @@
       "deadline": null
     },
     {
-      "id": "feed-secretariatadvisorsllc-4401585009",
+      "id": "feed-secretariatadvisorsllc-4396076009",
       "company": "Secretariat",
-      "title": "Intern, Damages & Valuations (Summer 2027)",
-      "location": "Washington, District of Columbia, United States",
+      "title": "Intern, Construction Delay ",
+      "location": "New York, New York, United States",
       "area": "Nationwide",
-      "category": "Investment",
-      "season": "Summer 2027",
+      "category": "Consulting",
+      "season": "Not specified",
       "eligibility": "unknown",
       "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
       "graduation_years": [
@@ -1455,12 +1343,35 @@
         2028
       ],
       "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396076009",
       "source": "Secretariat employer feed",
       "source_board": "secretariatadvisorsllc",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-09-10",
+      "posted_at": "2026-09-04",
+      "deadline": null
+    },
+    {
+      "id": "feed-secretariatadvisorsllc-4401614009",
+      "company": "Secretariat",
+      "title": "Intern, Damages & Valuations (Summer 2027)",
+      "location": "Chicago, Illinois, United States",
+      "area": "Nationwide",
+      "category": "Investment",
+      "season": "Summer 2027",
+      "eligibility": "confirmed",
+      "eligibility_note": "Employer text mentions 2029 graduation; verify exact allowed graduation window",
+      "graduation_years": [
+        2027,
+        2029
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401614009",
+      "source": "Secretariat employer feed",
+      "source_board": "secretariatadvisorsllc",
+      "status": "live-feed",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-11-30",
       "deadline": null
     },
     {
@@ -1479,6 +1390,29 @@
       ],
       "salary": null,
       "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
+      "source": "Secretariat employer feed",
+      "source_board": "secretariatadvisorsllc",
+      "status": "live-feed",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-09-10",
+      "deadline": null
+    },
+    {
+      "id": "feed-secretariatadvisorsllc-4401585009",
+      "company": "Secretariat",
+      "title": "Intern, Damages & Valuations (Summer 2027)",
+      "location": "Washington, District of Columbia, United States",
+      "area": "Nationwide",
+      "category": "Investment",
+      "season": "Summer 2027",
+      "eligibility": "unknown",
+      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
       "source": "Secretariat employer feed",
       "source_board": "secretariatadvisorsllc",
       "status": "live-feed",
@@ -2338,6 +2272,26 @@
       "deadline": null
     },
     {
+      "id": "feed-asteraearlycareer2027-4729020005",
+      "company": "Astera Labs Early Career 2027",
+      "title": "Hardware Lab Engineer Intern",
+      "location": "San Jose, CA",
+      "area": "Nationwide",
+      "category": "Investment",
+      "season": "Not specified",
+      "eligibility": "unknown",
+      "eligibility_note": "Not present on the latest successful employer feed; may have closed. Recheck before applying.",
+      "graduation_years": [],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4729020005",
+      "source": "Astera Labs Early Career 2027 employer feed",
+      "source_board": "asteraearlycareer2027",
+      "status": "not-seen",
+      "first_seen": "2026-11-16",
+      "posted_at": "2026-11-16",
+      "deadline": null
+    },
+    {
       "id": "feed-asteraearlycareer2027-4724488005",
       "company": "Astera Labs Early Career 2027",
       "title": "System Validation Engineer Intern",
@@ -2538,6 +2492,52 @@
       "deadline": null
     },
     {
+      "id": "feed-drivewealth-8039368003",
+      "company": "DriveWealth",
+      "title": "AI Consulting Associate Program (AI CAP) Brokerage Intern, Summer 2027",
+      "location": "Office - Chicago",
+      "area": "Nationwide",
+      "category": "Banking",
+      "season": "Summer 2027",
+      "eligibility": "unknown",
+      "eligibility_note": "Not present on the latest successful employer feed; may have closed. Recheck before applying.",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "salary": null,
+      "url": "https://boards.greenhouse.io/drivewealth/jobs/8039368003?gh_jid=8039368003",
+      "source": "DriveWealth employer feed",
+      "source_board": "drivewealth",
+      "status": "not-seen",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-11-25",
+      "deadline": null
+    },
+    {
+      "id": "feed-drivewealth-8038087003",
+      "company": "DriveWealth",
+      "title": "AI Consulting Associate Program (AI CAP) Product Owner Intern, Summer 2027",
+      "location": "Office - Chicago; Office - NYC",
+      "area": "Nationwide",
+      "category": "Consulting",
+      "season": "Summer 2027",
+      "eligibility": "unknown",
+      "eligibility_note": "Not present on the latest successful employer feed; may have closed. Recheck before applying.",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "salary": null,
+      "url": "https://boards.greenhouse.io/drivewealth/jobs/8038087003?gh_jid=8038087003",
+      "source": "DriveWealth employer feed",
+      "source_board": "drivewealth",
+      "status": "not-seen",
+      "first_seen": "2026-11-18",
+      "posted_at": "2026-11-25",
+      "deadline": null
+    },
+    {
       "id": "feed-galaxydigitalservices-6256234004",
       "company": "Galaxy",
       "title": "2027 Data Center Growth & Development Intern - NYC",
@@ -2558,6 +2558,29 @@
       "status": "not-seen",
       "first_seen": "2026-11-12",
       "posted_at": "2026-11-12",
+      "deadline": null
+    },
+    {
+      "id": "feed-galaxydigitalservices-6267160004",
+      "company": "Galaxy",
+      "title": "2027 FP&A Intern - NYC",
+      "location": "New York",
+      "area": "Nationwide",
+      "category": "Finance",
+      "season": "Not specified",
+      "eligibility": "unknown",
+      "eligibility_note": "Not present on the latest successful employer feed; may have closed. Recheck before applying.",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6267160004",
+      "source": "Galaxy employer feed",
+      "source_board": "galaxydigitalservices",
+      "status": "not-seen",
+      "first_seen": "2026-11-20",
+      "posted_at": "2026-11-20",
       "deadline": null
     },
     {
@@ -2774,29 +2797,6 @@
       "status": "not-seen",
       "first_seen": "2026-11-09",
       "posted_at": "2026-09-22",
-      "deadline": null
-    },
-    {
-      "id": "feed-secretariatadvisorsllc-4401614009",
-      "company": "Secretariat",
-      "title": "Intern, Damages & Valuations (Summer 2027)",
-      "location": "Chicago, Illinois, United States",
-      "area": "Nationwide",
-      "category": "Investment",
-      "season": "Summer 2027",
-      "eligibility": "confirmed",
-      "eligibility_note": "Not present on the latest successful employer feed; may have closed. Recheck before applying.",
-      "graduation_years": [
-        2027,
-        2029
-      ],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401614009",
-      "source": "Secretariat employer feed",
-      "source_board": "secretariatadvisorsllc",
-      "status": "not-seen",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-09-24",
       "deadline": null
     },
     {
