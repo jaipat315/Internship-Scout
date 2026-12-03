@@ -1,25 +1,6 @@
 {
-  "updated_at": "2026-12-02T11:50:33Z",
-  "added_ids": [
-    "feed-robinhood-8417892",
-    "feed-robinhood-8415840",
-    "feed-robinhood-8383411",
-    "feed-robinhood-8417835",
-    "feed-robinhood-8421058",
-    "feed-robinhood-8417792",
-    "feed-robinhood-8421861",
-    "feed-robinhood-8383312",
-    "feed-robinhood-8430292",
-    "feed-robinhood-8421830",
-    "feed-robinhood-8430220",
-    "feed-robinhood-8415762",
-    "feed-robinhood-8412547",
-    "feed-robinhood-8412429",
-    "feed-robinhood-8421891",
-    "feed-robinhood-8406644",
-    "feed-robinhood-8422091",
-    "feed-galaxydigitalservices-6275578004"
-  ],
+  "updated_at": "2026-12-03T15:55:20Z",
+  "added_ids": [],
   "errors": [],
-  "message": "Daily scan completed: 34 employer boards checked, 18 newly discovered internships."
+  "message": "Daily scan completed: 34 employer boards checked, 0 newly discovered internships."
 }
