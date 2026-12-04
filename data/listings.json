@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T15:55:20Z",
+  "updated_at": "2026-12-04T21:30:04Z",
   "update_type": "automated_feed_scan",
   "source_note": "ATS feeds checked. A job appears active only when an employer feed returned it; other listings remain unverified leads. Handshake requires a UGA login and is not scraped.",
   "successful_sources": 34,
@@ -123,28 +123,6 @@
       "status": "live-feed",
       "first_seen": "2026-11-09",
       "posted_at": "2026-11-03",
-      "deadline": null
-    },
-    {
-      "id": "feed-jencapinc-5198365007",
-      "company": "Jencap",
-      "title": "2027 Summer Insurance Internship",
-      "location": "Atlanta, GA; Houston, TX; Red Bank, NJ; Worcester, MA",
-      "area": "Atlanta",
-      "category": "Risk",
-      "season": "Summer 2027",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [
-        2028
-      ],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/jencapinc/jobs/5198365007",
-      "source": "Jencap employer feed",
-      "source_board": "jencapinc",
-      "status": "live-feed",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-11-06",
       "deadline": null
     },
     {
@@ -274,7 +252,7 @@
       "id": "feed-andurilindustries-5271826007",
       "company": "Anduril",
       "title": "2027 Business Operations Intern - Connected Warfare",
-      "location": "Costa Mesa, California, United States; Seattle, Washington, United States",
+      "location": "Costa Mesa, California, United States; Seattle, Washington, United States; Washington, District of Columbia, United States",
       "area": "Nationwide",
       "category": "Operations",
       "season": "Not specified",
@@ -287,7 +265,7 @@
       "source_board": "andurilindustries",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-11-16",
+      "posted_at": "2026-12-03",
       "deadline": null
     },
     {
@@ -307,7 +285,7 @@
       "source_board": "andurilindustries",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-11-16",
+      "posted_at": "2026-12-03",
       "deadline": null
     },
     {
@@ -327,7 +305,7 @@
       "source_board": "andurilindustries",
       "status": "live-feed",
       "first_seen": "2026-11-24",
-      "posted_at": "2026-11-23",
+      "posted_at": "2026-12-03",
       "deadline": null
     },
     {
@@ -511,26 +489,6 @@
       "status": "live-feed",
       "first_seen": "2026-11-24",
       "posted_at": "2026-11-23",
-      "deadline": null
-    },
-    {
-      "id": "feed-frazierdeeter-8031403003",
-      "company": "Frazier & Deeter",
-      "title": "Campus 2027 Summer Assurance Intern",
-      "location": "Nashville, Tennessee, United States",
-      "area": "Nationwide",
-      "category": "Audit",
-      "season": "Summer 2027",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/frazierdeeter/jobs/8031403003",
-      "source": "Frazier & Deeter employer feed",
-      "source_board": "frazierdeeter",
-      "status": "live-feed",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-10-13",
       "deadline": null
     },
     {
@@ -856,25 +814,69 @@
       "deadline": null
     },
     {
-      "id": "feed-nmi-5470254008",
-      "company": "NMI",
-      "title": "Business Strategy Intern ",
-      "location": "US, Remote",
-      "area": "Remote",
-      "category": "Strategy",
-      "season": "Not specified",
+      "id": "feed-jencapinc-5317348007",
+      "company": "Jencap",
+      "title": "2027 Summer Insurance Internship - Houston, TX",
+      "location": "Houston, TX",
+      "area": "Nationwide",
+      "category": "Risk",
+      "season": "Summer 2027",
       "eligibility": "unknown",
       "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
       "graduation_years": [
-        2027
+        2028
       ],
       "salary": null,
-      "url": "https://job-boards.greenhouse.io/nmi/jobs/5470254008",
-      "source": "NMI employer feed",
-      "source_board": "nmi",
+      "url": "https://job-boards.greenhouse.io/jencapinc/jobs/5317348007",
+      "source": "Jencap employer feed",
+      "source_board": "jencapinc",
+      "status": "live-feed",
+      "first_seen": "2026-12-04",
+      "posted_at": "2026-12-04",
+      "deadline": null
+    },
+    {
+      "id": "feed-jencapinc-5198365007",
+      "company": "Jencap",
+      "title": "2027 Summer Insurance Internship - Red Bank, NJ",
+      "location": "Red Bank, NJ",
+      "area": "Nationwide",
+      "category": "Risk",
+      "season": "Summer 2027",
+      "eligibility": "unknown",
+      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
+      "graduation_years": [
+        2028
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/jencapinc/jobs/5198365007",
+      "source": "Jencap employer feed",
+      "source_board": "jencapinc",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-11-04",
+      "posted_at": "2026-12-04",
+      "deadline": null
+    },
+    {
+      "id": "feed-jencapinc-5317349007",
+      "company": "Jencap",
+      "title": "2027 Summer Insurance Internship - Worcester, MA",
+      "location": "Worcester, MA",
+      "area": "Nationwide",
+      "category": "Risk",
+      "season": "Summer 2027",
+      "eligibility": "unknown",
+      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
+      "graduation_years": [
+        2028
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/jencapinc/jobs/5317349007",
+      "source": "Jencap employer feed",
+      "source_board": "jencapinc",
+      "status": "live-feed",
+      "first_seen": "2026-12-04",
+      "posted_at": "2026-12-04",
       "deadline": null
     },
     {
@@ -914,27 +916,7 @@
       "source_board": "northmarq",
       "status": "live-feed",
       "first_seen": "2026-11-19",
-      "posted_at": "2026-11-19",
-      "deadline": null
-    },
-    {
-      "id": "feed-northmarq-5414561008",
-      "company": "Northmarq",
-      "title": "Portfolio and Asset Management Intern, Summer 2027",
-      "location": "Minneapolis, Minnesota, United States",
-      "area": "Nationwide",
-      "category": "Investment",
-      "season": "Summer 2027",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/northmarq/jobs/5414561008",
-      "source": "Northmarq employer feed",
-      "source_board": "northmarq",
-      "status": "live-feed",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-09-28",
+      "posted_at": "2026-12-04",
       "deadline": null
     },
     {
@@ -1146,7 +1128,7 @@
       "id": "feed-rclco-8266046",
       "company": "RCLCO",
       "title": "2027 Summer Intern, Real Estate Economics & Consulting",
-      "location": "Austin / Los Angeles / Washington, D.C.",
+      "location": "Washington, D.C.",
       "area": "Nationwide",
       "category": "Consulting",
       "season": "Summer 2027",
@@ -1159,7 +1141,7 @@
       "source_board": "rclco",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-10-13",
+      "posted_at": "2026-12-04",
       "deadline": null
     },
     {
@@ -1634,10 +1616,10 @@
       "deadline": null
     },
     {
-      "id": "feed-secretariatadvisorsllc-4396076009",
+      "id": "feed-secretariatadvisorsllc-4396514009",
       "company": "Secretariat",
       "title": "Intern, Construction Delay ",
-      "location": "New York, New York, United States",
+      "location": "Washington, District of Columbia, United States",
       "area": "Nationwide",
       "category": "Consulting",
       "season": "Not specified",
@@ -1648,12 +1630,12 @@
         2028
       ],
       "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396076009",
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396514009",
       "source": "Secretariat employer feed",
       "source_board": "secretariatadvisorsllc",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-09-04",
+      "posted_at": "2026-09-08",
       "deadline": null
     },
     {
@@ -1680,13 +1662,13 @@
       "deadline": null
     },
     {
-      "id": "feed-secretariatadvisorsllc-4396514009",
+      "id": "feed-secretariatadvisorsllc-4401585009",
       "company": "Secretariat",
-      "title": "Intern, Construction Delay ",
+      "title": "Intern, Damages & Valuations (Summer 2027)",
       "location": "Washington, District of Columbia, United States",
       "area": "Nationwide",
-      "category": "Consulting",
-      "season": "Not specified",
+      "category": "Investment",
+      "season": "Summer 2027",
       "eligibility": "unknown",
       "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
       "graduation_years": [
@@ -1694,12 +1676,12 @@
         2028
       ],
       "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396514009",
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
       "source": "Secretariat employer feed",
       "source_board": "secretariatadvisorsllc",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-09-08",
+      "posted_at": "2026-09-10",
       "deadline": null
     },
     {
@@ -1718,29 +1700,6 @@
       ],
       "salary": null,
       "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
-      "source": "Secretariat employer feed",
-      "source_board": "secretariatadvisorsllc",
-      "status": "live-feed",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-09-10",
-      "deadline": null
-    },
-    {
-      "id": "feed-secretariatadvisorsllc-4401585009",
-      "company": "Secretariat",
-      "title": "Intern, Damages & Valuations (Summer 2027)",
-      "location": "Washington, District of Columbia, United States",
-      "area": "Nationwide",
-      "category": "Investment",
-      "season": "Summer 2027",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
       "source": "Secretariat employer feed",
       "source_board": "secretariatadvisorsllc",
       "status": "live-feed",
@@ -2886,6 +2845,26 @@
       "deadline": null
     },
     {
+      "id": "feed-frazierdeeter-8031403003",
+      "company": "Frazier & Deeter",
+      "title": "Campus 2027 Summer Assurance Intern",
+      "location": "Nashville, Tennessee, United States",
+      "area": "Nationwide",
+      "category": "Audit",
+      "season": "Summer 2027",
+      "eligibility": "unknown",
+      "eligibility_note": "Not present on the latest successful employer feed; may have closed. Recheck before applying.",
+      "graduation_years": [],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/frazierdeeter/jobs/8031403003",
+      "source": "Frazier & Deeter employer feed",
+      "source_board": "frazierdeeter",
+      "status": "not-seen",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-10-13",
+      "deadline": null
+    },
+    {
       "id": "feed-galaxydigitalservices-6256234004",
       "company": "Galaxy",
       "title": "2027 Data Center Growth & Development Intern - NYC",
@@ -3058,6 +3037,48 @@
       "deadline": null
     },
     {
+      "id": "feed-nmi-5470254008",
+      "company": "NMI",
+      "title": "Business Strategy Intern ",
+      "location": "US, Remote",
+      "area": "Remote",
+      "category": "Strategy",
+      "season": "Not specified",
+      "eligibility": "unknown",
+      "eligibility_note": "Not present on the latest successful employer feed; may have closed. Recheck before applying.",
+      "graduation_years": [
+        2027
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/nmi/jobs/5470254008",
+      "source": "NMI employer feed",
+      "source_board": "nmi",
+      "status": "not-seen",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-11-04",
+      "deadline": null
+    },
+    {
+      "id": "feed-northmarq-5414561008",
+      "company": "Northmarq",
+      "title": "Portfolio and Asset Management Intern, Summer 2027",
+      "location": "Minneapolis, Minnesota, United States",
+      "area": "Nationwide",
+      "category": "Investment",
+      "season": "Summer 2027",
+      "eligibility": "unknown",
+      "eligibility_note": "Not present on the latest successful employer feed; may have closed. Recheck before applying.",
+      "graduation_years": [],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/northmarq/jobs/5414561008",
+      "source": "Northmarq employer feed",
+      "source_board": "northmarq",
+      "status": "not-seen",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-09-28",
+      "deadline": null
+    },
+    {
       "id": "feed-northmarq-5415779008",
       "company": "Northmarq",
       "title": "Portfolio and Asset Management Intern, Summer 2027",
@@ -3139,6 +3160,29 @@
       "status": "not-seen",
       "first_seen": "2026-11-09",
       "posted_at": "2026-10-15",
+      "deadline": null
+    },
+    {
+      "id": "feed-secretariatadvisorsllc-4396076009",
+      "company": "Secretariat",
+      "title": "Intern, Construction Delay ",
+      "location": "New York, New York, United States",
+      "area": "Nationwide",
+      "category": "Consulting",
+      "season": "Not specified",
+      "eligibility": "unknown",
+      "eligibility_note": "Not present on the latest successful employer feed; may have closed. Recheck before applying.",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396076009",
+      "source": "Secretariat employer feed",
+      "source_board": "secretariatadvisorsllc",
+      "status": "not-seen",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-09-04",
       "deadline": null
     },
     {
