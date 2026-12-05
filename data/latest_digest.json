@@ -1,9 +1,6 @@
 {
-  "updated_at": "2026-12-04T21:30:04Z",
-  "added_ids": [
-    "feed-jencapinc-5317348007",
-    "feed-jencapinc-5317349007"
-  ],
+  "updated_at": "2026-12-05T21:19:07Z",
+  "added_ids": [],
   "errors": [],
-  "message": "Daily scan completed: 34 employer boards checked, 2 newly discovered internships."
+  "message": "Daily scan completed: 34 employer boards checked, 0 newly discovered internships."
 }
