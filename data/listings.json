@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T21:19:07Z",
+  "updated_at": "2026-12-06T21:20:14Z",
   "update_type": "automated_feed_scan",
   "source_note": "ATS feeds checked. A job appears active only when an employer feed returned it; other listings remain unverified leads. Handshake requires a UGA login and is not scraped.",
   "successful_sources": 34,
@@ -1593,6 +1593,29 @@
       "deadline": null
     },
     {
+      "id": "feed-secretariatadvisorsllc-4396459009",
+      "company": "Secretariat",
+      "title": "Intern, Construction Delay ",
+      "location": "Los Angeles, California, United States",
+      "area": "Nationwide",
+      "category": "Consulting",
+      "season": "Not specified",
+      "eligibility": "unknown",
+      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396459009",
+      "source": "Secretariat employer feed",
+      "source_board": "secretariatadvisorsllc",
+      "status": "live-feed",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-09-08",
+      "deadline": null
+    },
+    {
       "id": "feed-secretariatadvisorsllc-4396514009",
       "company": "Secretariat",
       "title": "Intern, Construction Delay ",
@@ -1639,13 +1662,13 @@
       "deadline": null
     },
     {
-      "id": "feed-secretariatadvisorsllc-4396459009",
+      "id": "feed-secretariatadvisorsllc-4401585009",
       "company": "Secretariat",
-      "title": "Intern, Construction Delay ",
-      "location": "Los Angeles, California, United States",
+      "title": "Intern, Damages & Valuations (Summer 2027)",
+      "location": "Washington, District of Columbia, United States",
       "area": "Nationwide",
-      "category": "Consulting",
-      "season": "Not specified",
+      "category": "Investment",
+      "season": "Summer 2027",
       "eligibility": "unknown",
       "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
       "graduation_years": [
@@ -1653,12 +1676,12 @@
         2028
       ],
       "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396459009",
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
       "source": "Secretariat employer feed",
       "source_board": "secretariatadvisorsllc",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-09-08",
+      "posted_at": "2026-09-10",
       "deadline": null
     },
     {
@@ -1677,29 +1700,6 @@
       ],
       "salary": null,
       "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
-      "source": "Secretariat employer feed",
-      "source_board": "secretariatadvisorsllc",
-      "status": "live-feed",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-09-10",
-      "deadline": null
-    },
-    {
-      "id": "feed-secretariatadvisorsllc-4401585009",
-      "company": "Secretariat",
-      "title": "Intern, Damages & Valuations (Summer 2027)",
-      "location": "Washington, District of Columbia, United States",
-      "area": "Nationwide",
-      "category": "Investment",
-      "season": "Summer 2027",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
       "source": "Secretariat employer feed",
       "source_board": "secretariatadvisorsllc",
       "status": "live-feed",
