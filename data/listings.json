@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T21:20:14Z",
+  "updated_at": "2026-12-08T03:00:13Z",
   "update_type": "automated_feed_scan",
   "source_note": "ATS feeds checked. A job appears active only when an employer feed returned it; other listings remain unverified leads. Handshake requires a UGA login and is not scraped.",
   "successful_sources": 34,
@@ -531,29 +531,6 @@
       "status": "live-feed",
       "first_seen": "2026-11-12",
       "posted_at": "2026-11-12",
-      "deadline": null
-    },
-    {
-      "id": "feed-galaxydigitalservices-6275578004",
-      "company": "Galaxy",
-      "title": "2027 Data Center Finance Intern - NYC",
-      "location": "New York",
-      "area": "Nationwide",
-      "category": "Finance",
-      "season": "Not specified",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6275578004",
-      "source": "Galaxy employer feed",
-      "source_board": "galaxydigitalservices",
-      "status": "live-feed",
-      "first_seen": "2026-12-02",
-      "posted_at": "2026-12-01",
       "deadline": null
     },
     {
@@ -1141,7 +1118,7 @@
       "source_board": "rclco",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-12-04",
+      "posted_at": "2026-12-07",
       "deadline": null
     },
     {
@@ -1616,29 +1593,6 @@
       "deadline": null
     },
     {
-      "id": "feed-secretariatadvisorsllc-4396514009",
-      "company": "Secretariat",
-      "title": "Intern, Construction Delay ",
-      "location": "Washington, District of Columbia, United States",
-      "area": "Nationwide",
-      "category": "Consulting",
-      "season": "Not specified",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396514009",
-      "source": "Secretariat employer feed",
-      "source_board": "secretariatadvisorsllc",
-      "status": "live-feed",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-09-08",
-      "deadline": null
-    },
-    {
       "id": "feed-secretariatadvisorsllc-4396088009",
       "company": "Secretariat",
       "title": "Intern, Construction Delay ",
@@ -1662,13 +1616,13 @@
       "deadline": null
     },
     {
-      "id": "feed-secretariatadvisorsllc-4401585009",
+      "id": "feed-secretariatadvisorsllc-4396514009",
       "company": "Secretariat",
-      "title": "Intern, Damages & Valuations (Summer 2027)",
+      "title": "Intern, Construction Delay ",
       "location": "Washington, District of Columbia, United States",
       "area": "Nationwide",
-      "category": "Investment",
-      "season": "Summer 2027",
+      "category": "Consulting",
+      "season": "Not specified",
       "eligibility": "unknown",
       "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
       "graduation_years": [
@@ -1676,12 +1630,12 @@
         2028
       ],
       "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396514009",
       "source": "Secretariat employer feed",
       "source_board": "secretariatadvisorsllc",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-09-10",
+      "posted_at": "2026-09-08",
       "deadline": null
     },
     {
@@ -1700,6 +1654,29 @@
       ],
       "salary": null,
       "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
+      "source": "Secretariat employer feed",
+      "source_board": "secretariatadvisorsllc",
+      "status": "live-feed",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-09-10",
+      "deadline": null
+    },
+    {
+      "id": "feed-secretariatadvisorsllc-4401585009",
+      "company": "Secretariat",
+      "title": "Intern, Damages & Valuations (Summer 2027)",
+      "location": "Washington, District of Columbia, United States",
+      "area": "Nationwide",
+      "category": "Investment",
+      "season": "Summer 2027",
+      "eligibility": "unknown",
+      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
       "source": "Secretariat employer feed",
       "source_board": "secretariatadvisorsllc",
       "status": "live-feed",
@@ -2862,6 +2839,29 @@
       "status": "not-seen",
       "first_seen": "2026-11-09",
       "posted_at": "2026-10-13",
+      "deadline": null
+    },
+    {
+      "id": "feed-galaxydigitalservices-6275578004",
+      "company": "Galaxy",
+      "title": "2027 Data Center Finance Intern - NYC",
+      "location": "New York",
+      "area": "Nationwide",
+      "category": "Finance",
+      "season": "Not specified",
+      "eligibility": "unknown",
+      "eligibility_note": "Not present on the latest successful employer feed; may have closed. Recheck before applying.",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6275578004",
+      "source": "Galaxy employer feed",
+      "source_board": "galaxydigitalservices",
+      "status": "not-seen",
+      "first_seen": "2026-12-02",
+      "posted_at": "2026-12-01",
       "deadline": null
     },
     {
