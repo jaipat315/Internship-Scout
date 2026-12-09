@@ -1,6 +1,8 @@
 {
-  "updated_at": "2026-12-08T03:00:13Z",
-  "added_ids": [],
+  "updated_at": "2026-12-09T00:08:10Z",
+  "added_ids": [
+    "feed-current-advisors-60a652e5-db23-4a1b-a82d-f21fe1b7a73d"
+  ],
   "errors": [],
-  "message": "Daily scan completed: 34 employer boards checked, 0 newly discovered internships."
+  "message": "Daily scan completed: 34 employer boards checked, 1 newly discovered internships."
 }

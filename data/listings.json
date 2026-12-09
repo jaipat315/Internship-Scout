@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T03:00:13Z",
+  "updated_at": "2026-12-09T00:08:10Z",
   "update_type": "automated_feed_scan",
   "source_note": "ATS feeds checked. A job appears active only when an employer feed returned it; other listings remain unverified leads. Handshake requires a UGA login and is not scraped.",
   "successful_sources": 34,
@@ -325,7 +325,7 @@
       "source_board": "asteraearlycareer2027",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-10-28",
+      "posted_at": "2026-12-07",
       "deadline": null
     },
     {
@@ -345,7 +345,7 @@
       "source_board": "asteraearlycareer2027",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-10-28",
+      "posted_at": "2026-12-07",
       "deadline": null
     },
     {
@@ -365,7 +365,7 @@
       "source_board": "asteraearlycareer2027",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-10-28",
+      "posted_at": "2026-12-07",
       "deadline": null
     },
     {
@@ -385,7 +385,7 @@
       "source_board": "asteraearlycareer2027",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-10-28",
+      "posted_at": "2026-12-07",
       "deadline": null
     },
     {
@@ -405,7 +405,7 @@
       "source_board": "asteraearlycareer2027",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-10-28",
+      "posted_at": "2026-12-07",
       "deadline": null
     },
     {
@@ -425,7 +425,7 @@
       "source_board": "asteraearlycareer2027",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-10-28",
+      "posted_at": "2026-12-07",
       "deadline": null
     },
     {
@@ -446,6 +446,26 @@
       "status": "live-feed",
       "first_seen": "2026-11-11",
       "posted_at": "2026-11-30",
+      "deadline": null
+    },
+    {
+      "id": "feed-current-advisors-60a652e5-db23-4a1b-a82d-f21fe1b7a73d",
+      "company": "Current Advisors & Partner Firms",
+      "title": "Intern",
+      "location": "New Jersey",
+      "area": "Nationwide",
+      "category": "Accounting",
+      "season": "Not specified",
+      "eligibility": "unknown",
+      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
+      "graduation_years": [],
+      "salary": null,
+      "url": "https://jobs.ashbyhq.com/current-advisors/60a652e5-db23-4a1b-a82d-f21fe1b7a73d",
+      "source": "Current Advisors & Partner Firms employer feed",
+      "source_board": "current-advisors",
+      "status": "live-feed",
+      "first_seen": "2026-12-09",
+      "posted_at": "2026-12-08",
       "deadline": null
     },
     {
@@ -530,7 +550,7 @@
       "source_board": "galaxydigitalservices",
       "status": "live-feed",
       "first_seen": "2026-11-12",
-      "posted_at": "2026-11-12",
+      "posted_at": "2026-12-08",
       "deadline": null
     },
     {
@@ -552,7 +572,7 @@
       "source_board": "galaxydigitalservices",
       "status": "live-feed",
       "first_seen": "2026-11-16",
-      "posted_at": "2026-11-16",
+      "posted_at": "2026-12-08",
       "deadline": null
     },
     {
@@ -893,7 +913,7 @@
       "source_board": "northmarq",
       "status": "live-feed",
       "first_seen": "2026-11-19",
-      "posted_at": "2026-12-04",
+      "posted_at": "2026-12-08",
       "deadline": null
     },
     {
@@ -1570,29 +1590,6 @@
       "deadline": null
     },
     {
-      "id": "feed-secretariatadvisorsllc-4396459009",
-      "company": "Secretariat",
-      "title": "Intern, Construction Delay ",
-      "location": "Los Angeles, California, United States",
-      "area": "Nationwide",
-      "category": "Consulting",
-      "season": "Not specified",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396459009",
-      "source": "Secretariat employer feed",
-      "source_board": "secretariatadvisorsllc",
-      "status": "live-feed",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-09-08",
-      "deadline": null
-    },
-    {
       "id": "feed-secretariatadvisorsllc-4396088009",
       "company": "Secretariat",
       "title": "Intern, Construction Delay ",
@@ -1613,6 +1610,29 @@
       "status": "live-feed",
       "first_seen": "2026-11-09",
       "posted_at": "2026-09-04",
+      "deadline": null
+    },
+    {
+      "id": "feed-secretariatadvisorsllc-4396459009",
+      "company": "Secretariat",
+      "title": "Intern, Construction Delay ",
+      "location": "Los Angeles, California, United States",
+      "area": "Nationwide",
+      "category": "Consulting",
+      "season": "Not specified",
+      "eligibility": "unknown",
+      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396459009",
+      "source": "Secretariat employer feed",
+      "source_board": "secretariatadvisorsllc",
+      "status": "live-feed",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-09-08",
       "deadline": null
     },
     {
@@ -1639,29 +1659,6 @@
       "deadline": null
     },
     {
-      "id": "feed-secretariatadvisorsllc-4401579009",
-      "company": "Secretariat",
-      "title": "Intern, Damages & Valuations (Summer 2027)",
-      "location": "Los Angeles, California, United States",
-      "area": "Nationwide",
-      "category": "Investment",
-      "season": "Summer 2027",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
-      "source": "Secretariat employer feed",
-      "source_board": "secretariatadvisorsllc",
-      "status": "live-feed",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-09-10",
-      "deadline": null
-    },
-    {
       "id": "feed-secretariatadvisorsllc-4401585009",
       "company": "Secretariat",
       "title": "Intern, Damages & Valuations (Summer 2027)",
@@ -1677,6 +1674,29 @@
       ],
       "salary": null,
       "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
+      "source": "Secretariat employer feed",
+      "source_board": "secretariatadvisorsllc",
+      "status": "live-feed",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-09-10",
+      "deadline": null
+    },
+    {
+      "id": "feed-secretariatadvisorsllc-4401579009",
+      "company": "Secretariat",
+      "title": "Intern, Damages & Valuations (Summer 2027)",
+      "location": "Los Angeles, California, United States",
+      "area": "Nationwide",
+      "category": "Investment",
+      "season": "Summer 2027",
+      "eligibility": "unknown",
+      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
       "source": "Secretariat employer feed",
       "source_board": "secretariatadvisorsllc",
       "status": "live-feed",
