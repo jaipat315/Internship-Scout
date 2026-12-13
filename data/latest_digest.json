@@ -1,11 +1,8 @@
 {
-  "updated_at": "2026-12-12T06:35:33Z",
-  "added_ids": [
-    "feed-robinhood-8475675",
-    "feed-current-advisors-4b638ef9-0ccc-400b-b37f-3c5031d9bb25"
-  ],
+  "updated_at": "2026-12-13T05:15:13Z",
+  "added_ids": [],
   "errors": [
     "DriveWealth: HTTPError — HTTP Error 404: Not Found"
   ],
-  "message": "Daily scan completed: 33 employer boards checked, 2 newly discovered internships."
+  "message": "Daily scan completed: 33 employer boards checked, 0 newly discovered internships."
 }
