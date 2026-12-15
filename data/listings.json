@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T04:25:36Z",
+  "updated_at": "2026-12-15T10:51:43Z",
   "update_type": "automated_feed_scan",
   "source_note": "ATS feeds checked. A job appears active only when an employer feed returned it; other listings remain unverified leads. Handshake requires a UGA login and is not scraped.",
   "successful_sources": 33,
@@ -203,6 +203,26 @@
       "status": "live-feed",
       "first_seen": "2026-11-09",
       "posted_at": "2026-08-25",
+      "deadline": null
+    },
+    {
+      "id": "feed-amwinsoffline-4472649009",
+      "company": "Amwins Group",
+      "title": "Brokerage Internship - Chicago, IL (Additional HM #1)",
+      "location": "10 South LaSalle Street Suite 2000 Chicago, Illinois 60603",
+      "area": "Nationwide",
+      "category": "Risk",
+      "season": "Not specified",
+      "eligibility": "unknown",
+      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
+      "graduation_years": [],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/amwinsoffline/jobs/4472649009",
+      "source": "Amwins Group employer feed",
+      "source_board": "amwinsoffline",
+      "status": "live-feed",
+      "first_seen": "2026-12-15",
+      "posted_at": "2026-12-14",
       "deadline": null
     },
     {
@@ -533,9 +553,9 @@
       "deadline": null
     },
     {
-      "id": "feed-galaxydigitalservices-6266835004",
+      "id": "feed-galaxydigitalservices-6267160004",
       "company": "Galaxy",
-      "title": "2027 Finance (Treasury) Intern - NYC",
+      "title": "2027 FP&A Intern - NYC",
       "location": "New York",
       "area": "Nationwide",
       "category": "Finance",
@@ -547,12 +567,12 @@
         2028
       ],
       "salary": null,
-      "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6266835004",
+      "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6267160004",
       "source": "Galaxy employer feed",
       "source_board": "galaxydigitalservices",
       "status": "live-feed",
       "first_seen": "2026-11-20",
-      "posted_at": "2026-11-19",
+      "posted_at": "2026-12-14",
       "deadline": null
     },
     {
@@ -750,7 +770,7 @@
       "source_board": "northmarq",
       "status": "live-feed",
       "first_seen": "2026-11-19",
-      "posted_at": "2026-12-08",
+      "posted_at": "2026-12-14",
       "deadline": null
     },
     {
@@ -2877,9 +2897,9 @@
       "deadline": null
     },
     {
-      "id": "feed-galaxydigitalservices-6267160004",
+      "id": "feed-galaxydigitalservices-6266835004",
       "company": "Galaxy",
-      "title": "2027 FP&A Intern - NYC",
+      "title": "2027 Finance (Treasury) Intern - NYC",
       "location": "New York",
       "area": "Nationwide",
       "category": "Finance",
@@ -2891,12 +2911,12 @@
         2028
       ],
       "salary": null,
-      "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6267160004",
+      "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6266835004",
       "source": "Galaxy employer feed",
       "source_board": "galaxydigitalservices",
       "status": "not-seen",
       "first_seen": "2026-11-20",
-      "posted_at": "2026-11-20",
+      "posted_at": "2026-11-19",
       "deadline": null
     },
     {

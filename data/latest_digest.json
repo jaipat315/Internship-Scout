@@ -1,8 +1,10 @@
 {
-  "updated_at": "2026-12-14T04:25:36Z",
-  "added_ids": [],
+  "updated_at": "2026-12-15T10:51:43Z",
+  "added_ids": [
+    "feed-amwinsoffline-4472649009"
+  ],
   "errors": [
     "DriveWealth: HTTPError — HTTP Error 404: Not Found"
   ],
-  "message": "Daily scan completed: 33 employer boards checked, 0 newly discovered internships."
+  "message": "Daily scan completed: 33 employer boards checked, 1 newly discovered internships."
 }
