@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:37:07Z",
+  "updated_at": "2026-12-16T21:46:53Z",
   "update_type": "automated_feed_scan",
   "source_note": "ATS feeds checked. A job appears active only when an employer feed returned it; other listings remain unverified leads. Handshake requires a UGA login and is not scraped.",
   "successful_sources": 33,
@@ -22,7 +22,7 @@
       "source_board": "amwinsoffline",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-16",
       "deadline": null
     },
     {
@@ -222,7 +222,7 @@
       "source_board": "amwinsoffline",
       "status": "live-feed",
       "first_seen": "2026-12-15",
-      "posted_at": "2026-12-14",
+      "posted_at": "2026-12-16",
       "deadline": null
     },
     {
@@ -242,7 +242,7 @@
       "source_board": "amwinsoffline",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-12-10",
+      "posted_at": "2026-12-16",
       "deadline": null
     },
     {
@@ -533,29 +533,6 @@
       "deadline": null
     },
     {
-      "id": "feed-galaxydigitalservices-6267160004",
-      "company": "Galaxy",
-      "title": "2027 FP&A Intern - NYC",
-      "location": "New York",
-      "area": "Nationwide",
-      "category": "Finance",
-      "season": "Not specified",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6267160004",
-      "source": "Galaxy employer feed",
-      "source_board": "galaxydigitalservices",
-      "status": "live-feed",
-      "first_seen": "2026-11-20",
-      "posted_at": "2026-12-14",
-      "deadline": null
-    },
-    {
       "id": "feed-galaxydigitalservices-6250004004",
       "company": "Galaxy",
       "title": "2027 Research Intern - NYC",
@@ -731,26 +708,6 @@
       "status": "live-feed",
       "first_seen": "2026-12-04",
       "posted_at": "2026-12-04",
-      "deadline": null
-    },
-    {
-      "id": "feed-northmarq-5406134008",
-      "company": "Northmarq",
-      "title": "Insurance Intern, Summer 2027",
-      "location": "Minneapolis, Minnesota, United States",
-      "area": "Nationwide",
-      "category": "Investment",
-      "season": "Summer 2027",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/northmarq/jobs/5406134008",
-      "source": "Northmarq employer feed",
-      "source_board": "northmarq",
-      "status": "live-feed",
-      "first_seen": "2026-11-19",
-      "posted_at": "2026-12-14",
       "deadline": null
     },
     {
@@ -1473,29 +1430,6 @@
       "deadline": null
     },
     {
-      "id": "feed-secretariatadvisorsllc-4396514009",
-      "company": "Secretariat",
-      "title": "Intern, Construction Delay ",
-      "location": "Washington, District of Columbia, United States",
-      "area": "Nationwide",
-      "category": "Consulting",
-      "season": "Not specified",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396514009",
-      "source": "Secretariat employer feed",
-      "source_board": "secretariatadvisorsllc",
-      "status": "live-feed",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-09-08",
-      "deadline": null
-    },
-    {
       "id": "feed-secretariatadvisorsllc-4396088009",
       "company": "Secretariat",
       "title": "Intern, Construction Delay ",
@@ -1542,13 +1476,13 @@
       "deadline": null
     },
     {
-      "id": "feed-secretariatadvisorsllc-4401579009",
+      "id": "feed-secretariatadvisorsllc-4396514009",
       "company": "Secretariat",
-      "title": "Intern, Damages & Valuations (Summer 2027)",
-      "location": "Los Angeles, California, United States",
+      "title": "Intern, Construction Delay ",
+      "location": "Washington, District of Columbia, United States",
       "area": "Nationwide",
-      "category": "Investment",
-      "season": "Summer 2027",
+      "category": "Consulting",
+      "season": "Not specified",
       "eligibility": "unknown",
       "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
       "graduation_years": [
@@ -1556,12 +1490,12 @@
         2028
       ],
       "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396514009",
       "source": "Secretariat employer feed",
       "source_board": "secretariatadvisorsllc",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-09-10",
+      "posted_at": "2026-09-08",
       "deadline": null
     },
     {
@@ -1580,6 +1514,29 @@
       ],
       "salary": null,
       "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
+      "source": "Secretariat employer feed",
+      "source_board": "secretariatadvisorsllc",
+      "status": "live-feed",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-09-10",
+      "deadline": null
+    },
+    {
+      "id": "feed-secretariatadvisorsllc-4401579009",
+      "company": "Secretariat",
+      "title": "Intern, Damages & Valuations (Summer 2027)",
+      "location": "Los Angeles, California, United States",
+      "area": "Nationwide",
+      "category": "Investment",
+      "season": "Summer 2027",
+      "eligibility": "unknown",
+      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
       "source": "Secretariat employer feed",
       "source_board": "secretariatadvisorsllc",
       "status": "live-feed",
@@ -2920,6 +2877,29 @@
       "deadline": null
     },
     {
+      "id": "feed-galaxydigitalservices-6267160004",
+      "company": "Galaxy",
+      "title": "2027 FP&A Intern - NYC",
+      "location": "New York",
+      "area": "Nationwide",
+      "category": "Finance",
+      "season": "Not specified",
+      "eligibility": "unknown",
+      "eligibility_note": "Not present on the latest successful employer feed; may have closed. Recheck before applying.",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6267160004",
+      "source": "Galaxy employer feed",
+      "source_board": "galaxydigitalservices",
+      "status": "not-seen",
+      "first_seen": "2026-11-20",
+      "posted_at": "2026-12-14",
+      "deadline": null
+    },
+    {
       "id": "feed-galaxydigitalservices-6240963004",
       "company": "Galaxy",
       "title": "2027 Investment Banking Summer Analyst - NYC",
@@ -3184,6 +3164,26 @@
       "status": "not-seen",
       "first_seen": "2026-11-13",
       "posted_at": "2026-11-13",
+      "deadline": null
+    },
+    {
+      "id": "feed-northmarq-5406134008",
+      "company": "Northmarq",
+      "title": "Insurance Intern, Summer 2027",
+      "location": "Minneapolis, Minnesota, United States",
+      "area": "Nationwide",
+      "category": "Investment",
+      "season": "Summer 2027",
+      "eligibility": "unknown",
+      "eligibility_note": "Not present on the latest successful employer feed; may have closed. Recheck before applying.",
+      "graduation_years": [],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/northmarq/jobs/5406134008",
+      "source": "Northmarq employer feed",
+      "source_board": "northmarq",
+      "status": "not-seen",
+      "first_seen": "2026-11-19",
+      "posted_at": "2026-12-14",
       "deadline": null
     },
     {
