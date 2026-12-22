@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:42:09Z",
+  "updated_at": "2026-12-22T19:56:07Z",
   "update_type": "automated_feed_scan",
   "source_note": "ATS feeds checked. A job appears active only when an employer feed returned it; other listings remain unverified leads. Handshake requires a UGA login and is not scraped.",
   "successful_sources": 32,
@@ -302,7 +302,7 @@
       "source_board": "asteraearlycareer2027",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-12-07",
+      "posted_at": "2026-12-21",
       "deadline": null
     },
     {
@@ -322,7 +322,7 @@
       "source_board": "asteraearlycareer2027",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-12-07",
+      "posted_at": "2026-12-21",
       "deadline": null
     },
     {
@@ -342,7 +342,7 @@
       "source_board": "asteraearlycareer2027",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-12-07",
+      "posted_at": "2026-12-21",
       "deadline": null
     },
     {
@@ -362,7 +362,7 @@
       "source_board": "asteraearlycareer2027",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-12-07",
+      "posted_at": "2026-12-21",
       "deadline": null
     },
     {
@@ -382,7 +382,7 @@
       "source_board": "asteraearlycareer2027",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-12-07",
+      "posted_at": "2026-12-21",
       "deadline": null
     },
     {
@@ -429,7 +429,7 @@
       "id": "feed-frazierdeeter-7978823003",
       "company": "Frazier & Deeter",
       "title": "Campus 2028 Spring Tax Intern",
-      "location": "Canton, Massachusetts, United States; Charlotte, North Carolina, United States; Huntsville, Alabama, United States; Nashville, Tennessee, United States; Plymouth, Minnesota, United States; Tampa, Florida, United States; Tuscaloosa, Alabama, United States",
+      "location": "Canton, Massachusetts, United States; Charlotte, North Carolina, United States; Nashville, Tennessee, United States; Plymouth, Minnesota, United States; Tampa, Florida, United States; Tuscaloosa, Alabama, United States",
       "area": "Nationwide",
       "category": "Tax",
       "season": "Spring 2028",
@@ -442,7 +442,7 @@
       "source_board": "frazierdeeter",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-12-21",
+      "posted_at": "2026-12-22",
       "deadline": null
     },
     {
@@ -1410,29 +1410,6 @@
       "deadline": null
     },
     {
-      "id": "feed-secretariatadvisorsllc-4396088009",
-      "company": "Secretariat",
-      "title": "Intern, Construction Delay ",
-      "location": "Houston, Texas, United States",
-      "area": "Nationwide",
-      "category": "Consulting",
-      "season": "Not specified",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396088009",
-      "source": "Secretariat employer feed",
-      "source_board": "secretariatadvisorsllc",
-      "status": "live-feed",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-09-04",
-      "deadline": null
-    },
-    {
       "id": "feed-secretariatadvisorsllc-4396459009",
       "company": "Secretariat",
       "title": "Intern, Construction Delay ",
@@ -1453,6 +1430,29 @@
       "status": "live-feed",
       "first_seen": "2026-11-09",
       "posted_at": "2026-09-08",
+      "deadline": null
+    },
+    {
+      "id": "feed-secretariatadvisorsllc-4396088009",
+      "company": "Secretariat",
+      "title": "Intern, Construction Delay ",
+      "location": "Houston, Texas, United States",
+      "area": "Nationwide",
+      "category": "Consulting",
+      "season": "Not specified",
+      "eligibility": "unknown",
+      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396088009",
+      "source": "Secretariat employer feed",
+      "source_board": "secretariatadvisorsllc",
+      "status": "live-feed",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-09-04",
       "deadline": null
     },
     {
@@ -1479,29 +1479,6 @@
       "deadline": null
     },
     {
-      "id": "feed-secretariatadvisorsllc-4401585009",
-      "company": "Secretariat",
-      "title": "Intern, Damages & Valuations (Summer 2027)",
-      "location": "Washington, District of Columbia, United States",
-      "area": "Nationwide",
-      "category": "Investment",
-      "season": "Summer 2027",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
-      "source": "Secretariat employer feed",
-      "source_board": "secretariatadvisorsllc",
-      "status": "live-feed",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-09-10",
-      "deadline": null
-    },
-    {
       "id": "feed-secretariatadvisorsllc-4401579009",
       "company": "Secretariat",
       "title": "Intern, Damages & Valuations (Summer 2027)",
@@ -1517,6 +1494,29 @@
       ],
       "salary": null,
       "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
+      "source": "Secretariat employer feed",
+      "source_board": "secretariatadvisorsllc",
+      "status": "live-feed",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-09-10",
+      "deadline": null
+    },
+    {
+      "id": "feed-secretariatadvisorsllc-4401585009",
+      "company": "Secretariat",
+      "title": "Intern, Damages & Valuations (Summer 2027)",
+      "location": "Washington, District of Columbia, United States",
+      "area": "Nationwide",
+      "category": "Investment",
+      "season": "Summer 2027",
+      "eligibility": "unknown",
+      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
       "source": "Secretariat employer feed",
       "source_board": "secretariatadvisorsllc",
       "status": "live-feed",
