@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T19:56:07Z",
+  "updated_at": "2026-12-23T19:37:33Z",
   "update_type": "automated_feed_scan",
   "source_note": "ATS feeds checked. A job appears active only when an employer feed returned it; other listings remain unverified leads. Handshake requires a UGA login and is not scraped.",
-  "successful_sources": 32,
+  "successful_sources": 33,
   "configured_sources": 34,
   "jobs": [
     {
@@ -262,7 +262,7 @@
       "source_board": "andurilindustries",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-12-11",
+      "posted_at": "2026-12-22",
       "deadline": null
     },
     {
@@ -282,7 +282,27 @@
       "source_board": "andurilindustries",
       "status": "live-feed",
       "first_seen": "2026-11-24",
-      "posted_at": "2026-12-11",
+      "posted_at": "2026-12-22",
+      "deadline": null
+    },
+    {
+      "id": "feed-Aprio-b75b9515-4120-41eb-bf20-0f755b6a8467",
+      "company": "Aprio",
+      "title": "Aprio Colombia - Tax Intern",
+      "location": "Medellin, Antioquia",
+      "area": "Nationwide",
+      "category": "Tax",
+      "season": "Not specified",
+      "eligibility": "unknown",
+      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
+      "graduation_years": [],
+      "salary": null,
+      "url": "https://jobs.lever.co/Aprio/b75b9515-4120-41eb-bf20-0f755b6a8467",
+      "source": "Aprio employer feed",
+      "source_board": "Aprio",
+      "status": "live-feed",
+      "first_seen": "2026-12-23",
+      "posted_at": "2026-12-22",
       "deadline": null
     },
     {
@@ -298,26 +318,6 @@
       "graduation_years": [],
       "salary": null,
       "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727602005",
-      "source": "Astera Labs Early Career 2027 employer feed",
-      "source_board": "asteraearlycareer2027",
-      "status": "live-feed",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-12-21",
-      "deadline": null
-    },
-    {
-      "id": "feed-asteraearlycareer2027-4743033005",
-      "company": "Astera Labs Early Career 2027",
-      "title": "Business Acceleration Intern",
-      "location": "San Jose, CA",
-      "area": "Nationwide",
-      "category": "Operations",
-      "season": "Not specified",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743033005",
       "source": "Astera Labs Early Career 2027 employer feed",
       "source_board": "asteraearlycareer2027",
       "status": "live-feed",
@@ -1367,6 +1367,29 @@
       "deadline": null
     },
     {
+      "id": "feed-robinhood-8207970",
+      "company": "Robinhood",
+      "title": "Security Risk Management Intern (Summer 2027)",
+      "location": "Menlo Park, CA",
+      "area": "Nationwide",
+      "category": "Risk",
+      "season": "Summer 2027",
+      "eligibility": "confirmed",
+      "eligibility_note": "Listing mentions sophomores or rising juniors; confirm full requirements",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "salary": null,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
+      "source": "Robinhood employer feed",
+      "source_board": "robinhood",
+      "status": "live-feed",
+      "first_seen": "2026-12-23",
+      "posted_at": "2026-12-22",
+      "deadline": null
+    },
+    {
       "id": "feed-scientech-research-b05bcb2f-2bb6-40c4-8702-3ba386eeab80",
       "company": "Scientech Research",
       "title": "Quantitative Researcher Intern",
@@ -1433,29 +1456,6 @@
       "deadline": null
     },
     {
-      "id": "feed-secretariatadvisorsllc-4396088009",
-      "company": "Secretariat",
-      "title": "Intern, Construction Delay ",
-      "location": "Houston, Texas, United States",
-      "area": "Nationwide",
-      "category": "Consulting",
-      "season": "Not specified",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396088009",
-      "source": "Secretariat employer feed",
-      "source_board": "secretariatadvisorsllc",
-      "status": "live-feed",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-09-04",
-      "deadline": null
-    },
-    {
       "id": "feed-secretariatadvisorsllc-4396514009",
       "company": "Secretariat",
       "title": "Intern, Construction Delay ",
@@ -1479,13 +1479,13 @@
       "deadline": null
     },
     {
-      "id": "feed-secretariatadvisorsllc-4401579009",
+      "id": "feed-secretariatadvisorsllc-4396088009",
       "company": "Secretariat",
-      "title": "Intern, Damages & Valuations (Summer 2027)",
-      "location": "Los Angeles, California, United States",
+      "title": "Intern, Construction Delay ",
+      "location": "Houston, Texas, United States",
       "area": "Nationwide",
-      "category": "Investment",
-      "season": "Summer 2027",
+      "category": "Consulting",
+      "season": "Not specified",
       "eligibility": "unknown",
       "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
       "graduation_years": [
@@ -1493,12 +1493,12 @@
         2028
       ],
       "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396088009",
       "source": "Secretariat employer feed",
       "source_board": "secretariatadvisorsllc",
       "status": "live-feed",
       "first_seen": "2026-11-09",
-      "posted_at": "2026-09-10",
+      "posted_at": "2026-09-04",
       "deadline": null
     },
     {
@@ -1517,6 +1517,29 @@
       ],
       "salary": null,
       "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
+      "source": "Secretariat employer feed",
+      "source_board": "secretariatadvisorsllc",
+      "status": "live-feed",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-09-10",
+      "deadline": null
+    },
+    {
+      "id": "feed-secretariatadvisorsllc-4401579009",
+      "company": "Secretariat",
+      "title": "Intern, Damages & Valuations (Summer 2027)",
+      "location": "Los Angeles, California, United States",
+      "area": "Nationwide",
+      "category": "Investment",
+      "season": "Summer 2027",
+      "eligibility": "unknown",
+      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
       "source": "Secretariat employer feed",
       "source_board": "secretariatadvisorsllc",
       "status": "live-feed",
@@ -2396,6 +2419,26 @@
       "status": "not-seen",
       "first_seen": "2026-11-09",
       "posted_at": "2026-09-08",
+      "deadline": null
+    },
+    {
+      "id": "feed-asteraearlycareer2027-4743033005",
+      "company": "Astera Labs Early Career 2027",
+      "title": "Business Acceleration Intern",
+      "location": "San Jose, CA",
+      "area": "Nationwide",
+      "category": "Operations",
+      "season": "Not specified",
+      "eligibility": "unknown",
+      "eligibility_note": "Not present on the latest successful employer feed; may have closed. Recheck before applying.",
+      "graduation_years": [],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743033005",
+      "source": "Astera Labs Early Career 2027 employer feed",
+      "source_board": "asteraearlycareer2027",
+      "status": "not-seen",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-12-21",
       "deadline": null
     },
     {
