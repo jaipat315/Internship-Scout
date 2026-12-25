@@ -1,8 +1,9 @@
 {
-  "updated_at": "2026-12-24T19:32:55Z",
+  "updated_at": "2026-12-25T19:20:41Z",
   "added_ids": [],
   "errors": [
-    "DriveWealth: HTTPError — HTTP Error 404: Not Found"
+    "DriveWealth: HTTPError — HTTP Error 404: Not Found",
+    "Anduril: UnicodeDecodeError — 'utf-8' codec can't decode byte 0xe2 in position 11999999: unexpected end of data"
   ],
-  "message": "Daily scan completed: 33 employer boards checked, 0 newly discovered internships."
+  "message": "Daily scan completed: 32 employer boards checked, 0 newly discovered internships."
 }

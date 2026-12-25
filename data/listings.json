@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T19:32:55Z",
+  "updated_at": "2026-12-25T19:20:41Z",
   "update_type": "automated_feed_scan",
   "source_note": "ATS feeds checked. A job appears active only when an employer feed returned it; other listings remain unverified leads. Handshake requires a UGA login and is not scraped.",
-  "successful_sources": 33,
+  "successful_sources": 32,
   "configured_sources": 34,
   "jobs": [
     {
@@ -533,29 +533,6 @@
       "status": "live-feed",
       "first_seen": "2026-11-09",
       "posted_at": "2026-12-01",
-      "deadline": null
-    },
-    {
-      "id": "feed-galaxydigitalservices-6250062004",
-      "company": "Galaxy",
-      "title": "2027 Risk Intern - NYC",
-      "location": "New York",
-      "area": "Nationwide",
-      "category": "Risk",
-      "season": "Not specified",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004",
-      "source": "Galaxy employer feed",
-      "source_board": "galaxydigitalservices",
-      "status": "live-feed",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-12-10",
       "deadline": null
     },
     {
@@ -2963,6 +2940,29 @@
       "status": "not-seen",
       "first_seen": "2026-11-09",
       "posted_at": "2026-11-20",
+      "deadline": null
+    },
+    {
+      "id": "feed-galaxydigitalservices-6250062004",
+      "company": "Galaxy",
+      "title": "2027 Risk Intern - NYC",
+      "location": "New York",
+      "area": "Nationwide",
+      "category": "Risk",
+      "season": "Not specified",
+      "eligibility": "unknown",
+      "eligibility_note": "Not present on the latest successful employer feed; may have closed. Recheck before applying.",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004",
+      "source": "Galaxy employer feed",
+      "source_board": "galaxydigitalservices",
+      "status": "not-seen",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-12-10",
       "deadline": null
     },
     {
