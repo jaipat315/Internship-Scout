@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T19:20:41Z",
+  "updated_at": "2026-12-26T18:09:11Z",
   "update_type": "automated_feed_scan",
   "source_note": "ATS feeds checked. A job appears active only when an employer feed returned it; other listings remain unverified leads. Handshake requires a UGA login and is not scraped.",
-  "successful_sources": 32,
+  "successful_sources": 33,
   "configured_sources": 34,
   "jobs": [
     {
@@ -363,6 +363,26 @@
       "status": "live-feed",
       "first_seen": "2026-11-09",
       "posted_at": "2026-12-21",
+      "deadline": null
+    },
+    {
+      "id": "feed-asteraearlycareer2027-4766655005",
+      "company": "Astera Labs Early Career 2027",
+      "title": "Product Applications Engineer Intern (Custom Silicon)",
+      "location": "San Jose, CA",
+      "area": "Nationwide",
+      "category": "Investment",
+      "season": "Not specified",
+      "eligibility": "unknown",
+      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
+      "graduation_years": [],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005",
+      "source": "Astera Labs Early Career 2027 employer feed",
+      "source_board": "asteraearlycareer2027",
+      "status": "live-feed",
+      "first_seen": "2026-12-26",
+      "posted_at": "2026-12-25",
       "deadline": null
     },
     {
@@ -1410,29 +1430,6 @@
       "deadline": null
     },
     {
-      "id": "feed-secretariatadvisorsllc-4396088009",
-      "company": "Secretariat",
-      "title": "Intern, Construction Delay ",
-      "location": "Houston, Texas, United States",
-      "area": "Nationwide",
-      "category": "Consulting",
-      "season": "Not specified",
-      "eligibility": "unknown",
-      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "salary": null,
-      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396088009",
-      "source": "Secretariat employer feed",
-      "source_board": "secretariatadvisorsllc",
-      "status": "live-feed",
-      "first_seen": "2026-11-09",
-      "posted_at": "2026-09-04",
-      "deadline": null
-    },
-    {
       "id": "feed-secretariatadvisorsllc-4396459009",
       "company": "Secretariat",
       "title": "Intern, Construction Delay ",
@@ -1476,6 +1473,29 @@
       "status": "live-feed",
       "first_seen": "2026-11-09",
       "posted_at": "2026-09-08",
+      "deadline": null
+    },
+    {
+      "id": "feed-secretariatadvisorsllc-4396088009",
+      "company": "Secretariat",
+      "title": "Intern, Construction Delay ",
+      "location": "Houston, Texas, United States",
+      "area": "Nationwide",
+      "category": "Consulting",
+      "season": "Not specified",
+      "eligibility": "unknown",
+      "eligibility_note": "Class-year eligibility is not explicitly established; verify before applying",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "salary": null,
+      "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396088009",
+      "source": "Secretariat employer feed",
+      "source_board": "secretariatadvisorsllc",
+      "status": "live-feed",
+      "first_seen": "2026-11-09",
+      "posted_at": "2026-09-04",
       "deadline": null
     },
     {
